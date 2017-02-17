@@ -15,7 +15,7 @@ debug开发中
 
 ### 问题
 [通信问题](https://github.com/daijinma/imgProcessing/wiki/electron%E7%9A%84%E9%80%9A%E4%BF%A1%E9%97%AE%E9%A2%98%EF%BC%88%E4%BC%A0%E9%80%92%E5%8F%82%E6%95%B0%EF%BC%89)
-
+(dialog)[https://github.com/daijinma/imgProcessing/wiki/dialog]
 ### 打包
 
 ```javascript
