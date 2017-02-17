@@ -16,12 +16,12 @@ dialog.showOpenDialog({
 	console.log(optional);  // ['path/a.jpg','path/b.jpg']
 })
 
-/** 
-* else
-* dialog.showOpenDialog  // 打开
-* dialog.showSaveDialog  // 保存
-* dialog.showMessageBox  // 消息
-* dialog.showErrorBox    // ERROR
+//  
+// else
+// dialog.showOpenDialog  // 打开
+// dialog.showSaveDialog  // 保存
+// dialog.showMessageBox  // 消息
+// dialog.showErrorBox    // ERROR
 
 **/
 ```
